@@ -1,141 +1,174 @@
 # Landed Cost Calculator, Shipment Variance & Retailer Deduction Recovery Excel Template (FMCG & Import Margin Bridge)
 
 [![License: Apache 2.0](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](https://www.apache.org/licenses/LICENSE-2.0)
-![Platform: Browser + Excel](https://img.shields.io/badge/Platform-Browser%20%2B%20Excel-2251FF)
+![Platform: Excel 2021+ / M365 + Browser Demo](https://img.shields.io/badge/Platform-Excel%20%2B%20Browser%20Demo-2251FF)
 ![Tool type: Cost Accounting & Margin Recovery](https://img.shields.io/badge/Tool-Landed%20Cost%20%26%20Deduction%20Audit-051C2C)
 
 <img width="1920" height="790" alt="image" src="https://github.com/user-attachments/assets/2b016445-ce04-4943-8a86-f1371b49f1a3" />
 
-**An import landed cost calculator, shipment cost variance reconciliation model, and retailer chargeback/deduction recovery Excel template. Built for consumer goods (FMCG) importers, supply chain analysts, and commercial finance controllers to reconcile PO estimates against actual ocean freight, customs duty, FX, and port drayage—while auditing retail remittance deductions (including Woolworths, Coles, ALDI, Kmart, and Big W) to expose true SKU-level net margin.**
-
-> **Access the Landed Cost & Retail Margin Bridge Tools (No Signup or Installation)**
->
-> - 🌐 **[Launch the Free Web-Based Landed Cost & Margin Bridge Simulator](https://hyvoid.github.io/landed-cost-calculator-retail-deduction-excel/)** — Test PO-to-shipment landed cost variance, FX impact decomposition, and retailer deduction classifications instantly in your browser (Free HTML Edition).
-> - 📥 **[Download the Full Landed Cost & Retailer Deduction Excel Workbook (.xlsx)](https://theseusworkshop.com/l/nakbxr?utm_source=github&utm_medium=GitHub%20README)** — Get the 5-sheet dynamic array Microsoft Excel template for offline shipment reconciliation, remittance dispute tracking, and recurring SKU profitability audits *(Paid Commercial Edition — backed by a 30-day money-back guarantee)*.
->
+**An import landed cost calculator, shipment cost variance reconciliation model, and retailer chargeback/deduction recovery Excel workbook. Built for consumer goods (FMCG) importers, supply chain analysts, and commercial finance controllers to reconcile PO estimates against actual ocean freight, customs duty, FX, and port drayage—while auditing retail remittance deductions (including Woolworths, Coles, ALDI, Kmart, and Big W) to expose true SKU-level net margin.**
 
 Designed specifically for **offshore sourcing and import distribution workflows**—spanning overseas factory POs, international ocean freight, Australian customs clearance (DAFF/ABF), local port drayage, and wholesale distribution into major retail chains (**Woolworths, Coles, ALDI, Kmart, and Big W**). Rather than replacing your ERP, general ledger, or customs broker, this Product Costing & Reconciliation Analyzer (PCRA) acts as an auditable decision-support layer answering one critical commercial question:
 
 **After FOB purchase price, ocean freight, customs duty, local port handling, foreign exchange (FX) swings, and retailer remittance deductions are fully reconciled, what net product margin is actually left—and which exceptions require immediate dispute or repricing action?**
 
+> **Try the workflow:** [Open the interactive Browser Demo](https://hyvoid.github.io/landed-cost-calculator-retail-deduction-excel/) — Explore a representative PO-to-shipment landed cost variance, FX impact decomposition, and retailer deduction workflow in your browser. This experience demonstrates the problem-solving process; it does not include the full multi-sheet analysis capabilities of the Excel workbook.
+>
+> **Use the Excel workbook:** [Get the Full PCRA Excel Workbook (.xlsx)](https://theseusworkshop.com/l/nakbxr?utm_source=github&utm_medium=GitHub%20README) — Obtain the 5-sheet dynamic-array Microsoft Excel template for offline shipment reconciliation, customizable retailer code mapping, remittance dispute tracking, and recurring monthly SKU profitability audits.
+
 ---
 
-## Core Import Costing Metrics & Retail Margin Leakage Problems Solved
+## Browser Demo vs. Full Excel Workbook at a Glance
 
-Instead of managing disconnected freight forwarder invoices, customs entry sheets, and retailer remittance PDFs, this framework unifies cost accounting and commercial deduction auditing. Here is how the model maps **import and retail distribution pain points** to automated **margin bridge metrics**:
+PCRA is delivered as a **5-sheet Microsoft Excel workbook (`.xlsx`)** for full operational reconciliation, paired with a **GitHub Pages Browser Demo** so you can inspect the decision logic before adopting the workbook. The Browser Demo illustrates a bounded, representative slice of the costing and deduction logic; the complete batch reconciliation engine, editable rule tables, and management reporting live in the Excel workbook.
 
-| Import & Retail Margin Pain Point | Automated Reconciliation & Audit Mechanism | Key Cost Accounting & Margin KPIs Tracked |
+| Capability / Component | Browser Demo (GitHub Pages) | Full Excel Workbook (`.xlsx`) |
+|---|:---:|:---:|
+| **Best For** | Exploring the landed-cost and deduction workflow before adopting the workbook | Running recurring offline shipment reconciliations, deduction audits, and SKU margin reviews on real business data |
+| **Access & Commercial Terms** | Free interactive browser trial (no signup or installation) | Paid Commercial Edition (one-time purchase, backed by a 30-day money-back guarantee) |
+| **Offline Use & Data Storage** | Browser-based interactive walkthrough (treat as demo-only; use synthetic data when testing) | Runs 100% locally in Microsoft 365 / Excel 2021+ with full offline file ownership |
+| **Save & Reuse Across Periods** | Session-oriented exploration only | Full local saving, repeatable period close templates, and archived monthly audit trails |
+| **Rules & Mapping Tables (`01_Rules_Mapping`)** | Preset representative parameters and sample codes | Fully editable FX controls, duty/FTA tables, variance tolerances, and retailer deduction dictionaries (Woolworths, Coles, ALDI, Kmart, Big W, or custom accounts) |
+| **Source Data Intake (`02_Source_Data`)** | Guided sample inputs | Structured paste-in tables for ERP PO estimates, freight/customs invoices, and remittance CSV exports (designed for batch reconciliation) |
+| **Landed-Cost Baseline Engine (`03_Cost_Engine`)** | Simplified web demonstration of baseline costing | Full dynamic-array recalculation per PO and SKU with automated understatement flags |
+| **Variance Decomposition & Deduction Triage (`04_Reconciliation`)** | Representative FX/freight variance and deduction classification preview | Full driver-by-driver reconciliation (FX, freight, duty, port/drayage), zero-residual arithmetic control, unmapped code alerts, owner assignments, and POD evidence checklists |
+| **Executive Margin Bridge & Dispute Queue (`05_Management_Summary`)** | Illustrative margin bridge view | Full SKU margin waterfall (Book $\rightarrow$ Realized $\rightarrow$ Net Effective), exception priority queue, and retailer recovery summaries |
+| **Technical Requirements** | Modern web browser | Microsoft 365 or Excel 2021+ (formula-driven dynamic arrays; no VBA macros) |
+
+- **Try the interactive process:** [Launch the Browser Demo](https://hyvoid.github.io/landed-cost-calculator-retail-deduction-excel/)
+- **Download the complete Excel tool:** [Get the Full Excel Workbook (.xlsx) on Theseus Workshop](https://theseusworkshop.com/l/nakbxr?utm_source=github&utm_medium=GitHub%20README)
+
+---
+
+## What It Helps You Track
+
+Instead of managing disconnected freight forwarder invoices, customs entry sheets, and retailer remittance PDFs, PCRA unifies import cost accounting and commercial deduction auditing inside one structured workbook.
+
+| Import & Retail Margin Pain Point | What the Workbook Handles | Key Cost Accounting & Margin KPIs / Decisions Supported |
 | :--- | :--- | :--- |
-| **Understated Standard / Estimated Landed Costs** | Recalculates true baseline landed cost per PO and SKU from raw component rules, exposing omitted cost elements before they distort wholesale pricing. | Expected vs. recalculated standard landed cost ($/unit), baseline understatement flag |
-| **Unallocated Ocean Freight, Duty & Port Charges** | Allocates actual container-level ocean freight, customs tariff duties, port terminal handling (THC), and local drayage across verified received unit quantities. | Realized landed cost per unit, freight/duty/port/drayage cost split per SKU |
-| **Blended FX vs. Logistics Cost Overruns** | Decomposes total shipment cost variance by isolating foreign exchange (budget vs. actual spot/hedged rate) from operational freight and duty rate spikes. | Total landed cost variance ($ / %), FX variance driver, freight & duty overrun attribution |
-| **Illusory "Book Gross Margin" Reporting** | Builds a multi-stage SKU margin bridge connecting accounting book margin to realized shipment costs and post-sale retail deductions. | Book Gross Margin (%) $\rightarrow$ Realized Landed Margin (%) $\rightarrow$ Net Effective Margin (%) |
-| **Cryptic Retailer Remittance & Chargeback Codes** | Normalizes fragmented deduction codes across major grocers and department stores into standardized buckets (contractual rebates vs. disputable fines). | Normalized deduction category (Trading Terms, Co-op, DIFOT/OTIF Fines, Ullage/Damage), unmapped code alerts |
-| **Missed Retailer Claim & Chargeback Recoveries** | Flags high-value disputable deductions against configurable dollar thresholds, assigning dispute owners and required POD/delivery evidence checklists. | Recoverable deduction pool ($), dispute recovery status, high-priority SKU exception queue |
+| **Understated Standard / Estimated Landed Costs** | Recalculates baseline landed cost per PO and SKU from raw component rules (`03_Cost_Engine`), exposing omitted cost elements before they distort wholesale pricing. | Expected vs. recalculated standard landed cost ($/unit), baseline understatement audit flag |
+| **Unallocated Ocean Freight, Duty & Port Charges** | Allocates actual container-level ocean freight, customs tariff duties, port terminal handling (THC), and local drayage across verified received unit quantities (`04_Reconciliation`). | Realized landed cost per unit, freight/duty/port/drayage cost split per SKU |
+| **Blended FX vs. Logistics Cost Overruns** | Decomposes total shipment cost variance by isolating foreign exchange movement (budget vs. actual rate) from operational freight, duty, and port overruns. | Total landed cost variance ($ / %), FX variance driver, freight/duty/port overrun attribution, zero-residual check |
+| **Illusory "Book Gross Margin" Reporting** | Builds a multi-stage SKU margin bridge (`05_Management_Summary`) connecting accounting book margin to realized shipment costs and post-sale retail deductions. | Book Gross Margin (%) $\rightarrow$ Realized Landed Margin (%) $\rightarrow$ Net Effective Margin (%), total margin erosion |
+| **Cryptic Retailer Remittance & Chargeback Codes** | Normalizes fragmented deduction codes across major grocers and department stores into standardized commercial buckets (`01_Rules_Mapping` + `04_Reconciliation`). | Normalized deduction category (Trading Terms, Co-op, DIFOT/OTIF Fines, Ullage/Damage), unmapped `CLAIM-UNKNOWN` alerts |
+| **Missed Retailer Claim & Chargeback Recoveries** | Flags high-value disputable deductions against configurable dollar thresholds, assigning dispute owners and required POD/delivery evidence checklists. | Recoverable deduction pool ($), dispute recovery status, prioritized SKU & claim action queue |
 
 ---
 
-## Step-by-Step Tutorial: How to Reconcile Import Landed Costs & Audit Retailer Deductions
+## Quick Start Workflow
 
-The workbook follows a structured **4-stage shipment-close and monthly financial reconciliation workflow**: configure your FX, duty, and retailer code mappings once, drop in raw ERP/remittance exports, inspect the variance bridge, and trigger claim recoveries.
+The Excel workbook follows a structured **4-stage shipment-close and monthly financial reconciliation workflow**: configure your FX, duty, and retailer code mappings once, paste in raw ERP and remittance exports, audit the variance bridge, and trigger claim recoveries.
 
-### Step 1: Configure FX Rates, Variance Thresholds & Retailer Deduction Mappings
-Open the `01_Rules_Mapping` sheet to establish your commercial governance parameters and lookup tables:
-
+### Step 1: Configure FX Rates, Variance Thresholds & Retailer Deduction Mappings (`01_Rules_Mapping`)
+Establish your commercial governance parameters and lookup tables once per reporting period:
 - **Financial & FX Controls:** Set the reporting period, base accounting currency (e.g., `AUD` / `USD`), budgeted exchange rate, actual realized exchange rate, and target gross margin floor.
 - **Exception Alert Thresholds:** Define acceptable landed-cost variance tolerances (%) and the dollar threshold for high-value retailer deduction alerts.
-- **Tariff & Retailer Code Normalization:** Review customs duty rates and map proprietary retailer deduction codes (across Woolworths, Coles, ALDI, Kmart, Big W) to standardized accounting categories and recovery eligibility rules.
+- **Tariff & Retailer Code Normalization:** Review customs duty rates and map proprietary retailer deduction codes (across Woolworths, Coles, ALDI, Kmart, Big W, or your own accounts) to standardized accounting categories, recoverability flags, owners, and evidence requirements.
 
-### Step 2: Import PO Estimates, Customs Invoices & Retailer Remittance Statements
-Export raw transaction records from your ERP, inventory system, customs broker, or retailer supplier portals (e.g., SAP, NetSuite, MYOB, Cin7, Dear/Unleashed, vendor remittance CSVs) and paste them into the structured input blocks in `02_Source_Data`:
-
+### Step 2: Import PO Estimates, Customs Invoices & Retailer Remittance Statements (`02_Source_Data`)
+Export raw transaction records from your ERP, inventory platform, customs broker, or retailer supplier portals (e.g., SAP, NetSuite, MYOB, Cin7, Dear/Unleashed, vendor remittance CSVs) and paste values into the designated input tables:
 - **Purchasing & Receiving:** Purchase Order (PO) cost estimates and actual warehouse receipt quantities by SKU.
 - **Logistics & Customs Clearance:** Actual international freight invoices, customs duty assessments, port charges, and domestic drayage bills.
 - **Commercial Sales & Deductions:** Gross retailer sales invoices and line-item remittance deduction statements (retaining original document reference IDs for audit traceability).
 
-### Step 3: Audit the Landed Cost Engine & Variance Decomposition
-Navigate through the automated calculation sheets to verify shipment economics before finalizing management reports:
+### Step 3: Audit the Landed Cost Engine & Variance Decomposition (`03_Cost_Engine` & `04_Reconciliation`)
+Inspect the automated calculation layers before relying on management outputs:
+1. **Baseline Cost Verification (`03_Cost_Engine`):** Review the recalculated standard landed cost per SKU to catch missing duty, freight, or local port assumptions in your original pricing sheet.
+2. **Variance & Deduction Reconciliation (`04_Reconciliation`):** Audit actual per-unit landed costs, driver-by-driver variance attribution (FX vs. Freight vs. Duty vs. Port), normalized retailer deduction buckets, and automated recovery flags.
+3. **Zero-Residual Integrity Check:** Confirm that unmapped code warnings (`CLAIM-UNKNOWN`) are resolved and the variance reconciliation residual equals zero within rounding policy.
 
-1. **Baseline Cost Verification (`03_Cost_Engine`):** Inspect the recalculated standard landed cost per SKU to catch missing duty or freight assumptions in your initial pricing sheet.
-2. **Variance & Deduction Reconciliation (`04_Reconciliation`):** Review actual per-unit landed costs, driver-by-driver variance attribution (FX vs. Freight vs. Duty vs. Port), normalized retailer deduction buckets, and automated recovery flags.
-3. **Zero-Residual Integrity Check:** Verify that all validation warnings are cleared and the reconciliation residual equals zero before relying on executive outputs.
+### Step 4: Prioritize Chargeback Disputes & Repricing Actions (`05_Management_Summary`)
+Turn reconciled financial variances into commercial decisions:
+- Inspect the **SKU Margin Bridge** for products suffering severe erosion (for example, an illustrative SKU dropping from a `35% Book Gross Margin` down to a `24% Net Effective Margin`).
+- Review the **Dispute Recovery Queue**, assign an account manager or logistics owner, compile proof-of-delivery (POD) or buyer email evidence, and track claim recovery status through resolution.
 
-### Step 4: Prioritize Chargeback Disputes & Operationalize in the Excel Workbook
-Open `05_Management_Summary` to turn financial variances into commercial actions:
-- Inspect the **Margin Bridge** for products suffering severe erosion (e.g., a SKU dropping from a `35% Book Gross Margin` down to a `24% Net Effective Margin`).
-- Review the **Dispute Recovery Queue**, assign an account manager or logistics owner, compile proof-of-delivery (POD) or buyer email evidence, and track claim status through resolution.
-
-> 🚢 **Ready to stop margin leakage across your import shipments and retail accounts?** 
-> After exploring the variance bridge in the **[Free Browser-Based Landed Cost & Margin Simulator](https://hyvoid.github.io/landed-cost-calculator-retail-deduction-excel/)**, get the **[Full PCRA Landed Cost & Deduction Recovery Excel Workbook (.xlsx)](https://theseusworkshop.com/l/nakbxr?utm_source=github&utm_medium=GitHub%20README)** to process your own shipment batches offline, customize retailer deduction mappings, and maintain a repeatable monthly margin audit *(requires Microsoft 365 or Excel 2021+ for dynamic array formulas; backed by a 30-day money-back guarantee)*.
+> **Browser Demo vs. Workbook Workflow Note:** In the [Browser Demo](https://hyvoid.github.io/landed-cost-calculator-retail-deduction-excel/), you can walk through a guided, representative version of **Steps 3 and 4** using sample shipment and deduction inputs to see how the variance decomposition and margin bridge respond. Full rule customization (**Step 1**), multi-row ERP/remittance batch paste-in (**Step 2**), repeatable monthly close files, and complete dispute queues require the **Full Excel Workbook (`.xlsx`)**.
 
 ---
 
-## Why I Built This Import Landed Cost & Retail Margin Bridge Framework
+## The Business Logic & Methodology
 
-In an offshore import and wholesale retail distribution business, the factory FOB purchase price is merely the starting line of product costing.
+PCRA combines five complementary analytical disciplines—**landed-cost reconstruction, unit-cost allocation, variance decomposition, deduction classification, and margin-bridge analysis**—so each layer controls a distinct commercial failure mode.
 
-A commercial quote is typically built months in advance using a budgeted foreign exchange rate and estimated container freight. When the physical shipment clears customs, the importer faces actual ocean freight surcharges, customs tariff duties, port terminal handling fees, and domestic drayage bills. Weeks after delivery to retail distribution centers, retailer remittance advices arrive—deducting promotional co-op rebates, DIFOT/OTIF late-delivery penalties, barcode/carton compliance fines, or shortage claims. Because these records arrive weeks apart across freight forwarders, customs brokers, warehouse teams, and accounts receivable, they rarely live in the same system.
+- **Landed-cost reconstruction** establishes an independent baseline from purchase and import cost rules rather than assuming a historical spreadsheet figure is complete.
+- **Unit-cost allocation** translates container- and shipment-level invoices onto verified received quantities so logistics costs become comparable with SKU-level unit economics.
+- **Variance decomposition** separates a headline cost overrun into explicit operational and currency drivers, enforced by an arithmetic reconciliation residual check.
+- **Deduction classification** adds a commercial-control layer between accounting write-offs and claim disputes, distinguishing agreed trading terms from potentially recoverable compliance penalties.
+- **Margin-bridge analysis** connects operational variances and retail remittance deductions directly to SKU viability, showing leadership whether to reprice, renegotiate, fix DIFOT execution, or lodge a dispute.
 
-### The "35% Book Margin vs. 24% Net Effective Margin" Illusion
-The core analytical failure in wholesale distribution is treating each departmental spreadsheet as complete:
-- A **purchasing cost sheet** can be mathematically accurate while completely omitting local port drayage or customs entry fees.
-- A **sales gross margin report** looks healthy at **35% Book Margin** because it relies on outdated standard landed costs.
-- An **accounts receivable ledger** writes off retailer compliance deductions as routine cost-of-doing-business without checking whether warehouse PODs support a formal dispute—or conversely, wastes staff hours chasing contractual rebates that are non-recoverable.
+### The Industry Logic Behind Import Landed Costing & Retail Deductions (and 3 Costly Blind Spots)
 
-When actual shipment overruns and unrecovered retailer deductions are bridged together, that "healthy" **35% book gross margin SKU frequently collapses to a 24% net effective margin**. At 24%, the commercial action changes completely: the team must immediately reprice the SKU, renegotiate freight/supplier terms, fix warehouse DIFOT compliance, or file a deduction recovery claim.
+> **Core Operational Principle:** In offshore import and wholesale retail distribution, factory FOB price is only the starting line—and departmental spreadsheets that reconcile cleanly in isolation routinely mask severe SKU-level margin erosion when combined.
 
-I built PCRA to package that end-to-end diagnostic workflow into an inspectable, repeatable workbook—making hidden cost assumptions and disputable retail deductions visible before margin erosion becomes permanent.
+A commercial quote is typically built months in advance using a budgeted exchange rate and estimated ocean freight. By the time goods clear customs and reach retail distribution centers, actual freight surcharges, tariff duties, port handling fees, domestic drayage, and post-delivery retailer deductions arrive weeks apart across freight forwarders, customs brokers, warehouse teams, and accounts receivable. Because those records rarely live in the same system, three recurring blind spots emerge:
 
----
+#### 1. The "Unverified Standard Baseline" Blind Spot
+- **What happens in practice:** A commercial team keeps a SKU's wholesale price unchanged because the ERP or purchasing sheet shows an acceptable standard margin.
+- **Why the common approach fails:** A historical book landed-cost cell is treated as verified fact even when port drayage, customs entry charges, or updated duty rates were omitted from the original formula.
+- **The consequence:** Understated baselines silently flow into wholesale price lists, causing teams to underprice SKUs before a single container even sails.
+- **How PCRA addresses it:** `03_Cost_Engine` independently recalculates expected landed cost per PO and SKU from configured FX, FOB, freight, duty, and local charge rules, flagging material baseline gaps before pricing reviews.
 
-## Disconnected Import Spreadsheets vs. Integrated Landed Cost & Deduction Engine
+#### 2. The "Blended Cost Overrun" Blind Spot
+- **What happens in practice:** Total shipment costs exceed budget, so leadership asks logistics to renegotiate ocean freight rates.
+- **Why the common approach fails:** A single total variance figure quantifies the financial outcome, not its root cause—lumping currency depreciation, tariff shifts, port detention, and freight spikes into one number.
+- **The consequence:** Teams chase the wrong cost owner (blaming forwarders for an unhedged FX move, or blaming FX for domestic drayage inflation) while real margin leaks persist.
+- **How PCRA addresses it:** `04_Reconciliation` decomposes total variance into explicit **FX, ocean freight, customs duty, and port/drayage** drivers and validates that all mapped components reconcile to the total with zero unexplained residual.
 
-| Costing & Margin Audit Dimension | Disconnected ERP Exports & Ad-Hoc Cost Sheets | PCRA Landed Cost & Margin Bridge Workbook (This Tool) |
+#### 3. The "35% Book Margin vs. 24% Net Effective Margin" Illusion (Undifferentiated Retail Deductions)
+- **What happens in practice:** Sales reports show a healthy illustrative **35% Book Gross Margin**, while Accounts Receivable either writes off all retailer remittance deductions as routine "cost of doing business" or wastes staff hours disputing non-recoverable contractual rebates.
+- **Why the common approach fails:** Raw retailer remittance codes mix agreed commercial rebates (trading terms, co-op funding) with disputable supply-chain penalties (DIFOT/OTIF late fines, shortage claims, carton compliance charges) across different naming conventions per retail chain.
+- **The consequence:** Once actual landed-cost overruns and unrecovered compliance deductions are bridged together, that "healthy" **35% book margin SKU can collapse to an illustrative 24% net effective margin**—fundamentally changing whether the product should be repriced, disputed, or ranged.
+- **How PCRA addresses it:** `01_Rules_Mapping` normalizes **Retailer + Raw Code** pairs into standardized commercial buckets with recoverability flags, action owners, and POD evidence checklists, while `05_Management_Summary` bridges Book Gross Margin $\rightarrow$ Realized Landed Margin $\rightarrow$ Net Effective Margin.
+
+### Why Understanding the Margin Bridge Is Easy — But Applying It Yourself Breaks Down
+
+In principle, bridging PO estimates to actual landed costs and retail deductions sounds like straightforward arithmetic. In day-to-day wholesale operations, maintaining that bridge in an ad-hoc spreadsheet breaks down because multiple operational variables move out of sync:
+
+| Interacting Factor | What Goes Wrong in a DIY Spreadsheet / Manual Process | How This Workbook Handles It |
 | :--- | :--- | :--- |
-| **Standard Landed Cost Baselines** | Omitted port fees or duty miscalculations flow silently into wholesale price lists and margin reports. | Independently recalculates expected landed cost by PO and SKU, flagging understated baselines prior to pricing review. |
-| **Post-PO Freight & Customs Allocation** | Container freight, customs duty, and local drayage invoices arrive late and get booked to lump-sum overhead accounts. | Allocates actual shipment-level logistics and customs charges across received unit quantities down to the SKU level. |
-| **FX vs. Freight Variance Attribution** | Finance teams see a total cost overrun but cannot isolate currency depreciation from freight forwarder rate hikes. | Decomposes landed cost variance by specific driver (**FX movement, ocean freight, customs duty, port handling, drayage**). |
-| **Multi-Retailer Deduction Normalization** | Cryptic remittance codes across Woolworths, Coles, ALDI, Kmart, and Big W prevent cross-account loss analysis. | Normalizes retailer-specific deduction codes into structured buckets and highlights unmapped codes for immediate classification. |
-| **Retail Chargeback & Fine Recovery** | Disputable DIFOT fines and shortage claims sit buried inside promotional rebate deductions, leaving cash on the table. | Applies dollar thresholds, recovery eligibility flags, owner assignments, and evidence checklists to build an actionable dispute queue. |
-| **True SKU Profitability Visibility** | Leadership relies on a single headline Gross Margin % that masks supply chain overruns and retail compliance leakage. | Generates an end-to-end **SKU Margin Bridge** (`Book Gross Margin` $\rightarrow$ `Realized Landed Margin` $\rightarrow$ `Net Effective Margin`). |
+| **Budget vs. Realized FX Timing** | Quotes are locked at a budgeted FX rate months before supplier settlement, and manual re-conversions blur currency impact with supplier or freight changes. | `Table_FX` tracks budget vs. actual rates centrally, and `04_Reconciliation` isolates FX variance explicitly from operational cost overruns. |
+| **Container-Level Bills vs. Received SKU Quantities** | Ocean freight, THC, and drayage arrive as lump-sum container invoices that must be allocated across actual received units—which often differ from ordered PO quantities. | `02_Source_Data` links PO estimates to actual logistics invoices and verified received quantities so `04_Reconciliation` computes consistent per-unit realized costs. |
+| **Staggered Document Arrival Across Teams** | POs, customs entries, drayage bills, and retail remittance advices arrive weeks apart across purchasing, logistics, and AR, causing broken VLOOKUPs or dropped rows. | A one-way 5-sheet architecture separates raw source intake (`02_Source_Data`) from dynamic-array calculation layers (`03_Cost_Engine`, `04_Reconciliation`) while preserving document reference IDs. |
+| **Multi-Retailer Cryptic Deduction Codes** | Woolworths, Coles, ALDI, Kmart, and Big W each use different remittance codes; manual sorting hides new codes or mixes rebates with fines. | Composite `Retailer + Raw Code` normalization via `XLOOKUP` maps known codes to standard categories and surfaces unmapped codes explicitly as `CLAIM-UNKNOWN`. |
+| **Reconciliation Drift & Silent Formula Gaps** | Adding a new charge line or overwriting a formula cell in an ad-hoc sheet creates silent mismatches between component variances and total P&L impact. | Built-in zero-residual variance checks and validation status flags surface missing charges, unmatched PO keys, or obstructed dynamic-array ranges before executive reporting. |
+| **Dispute Prioritization vs. Low-Value Noise** | AR teams either ignore small-to-medium compliance fines or spend hours chasing deductions without knowing which documents (POD, ASN, buyer email) are needed. | Configurable dollar thresholds (`Param_Tol_Deduct`), recoverability flags, owner assignments, and evidence checklists generate a prioritized dispute queue in `05_Management_Summary`. |
+
+### Disconnected Import Spreadsheets vs. This Workbook
+
+| Real-World Challenge | Disconnected ERP Exports & Ad-Hoc Cost Sheets | How This Workbook Handles It |
+| :--- | :--- | :--- |
+| **Verifying Standard Landed Cost Baselines** | Omitted port fees or outdated duty calculations flow silently into wholesale price lists and margin reports. | Independently recalculates expected landed cost by PO and SKU in `03_Cost_Engine`, flagging understated baselines prior to pricing review. |
+| **Allocating Post-PO Freight & Customs Charges** | Container freight, customs duty, and local drayage invoices arrive late and get booked to lump-sum overhead accounts. | Allocates actual shipment-level logistics and customs charges across received unit quantities down to the SKU level in `04_Reconciliation`. |
+| **Explaining FX vs. Freight Margin Overruns** | Finance teams see a total cost overrun but cannot cleanly separate currency depreciation from freight forwarder rate hikes. | Decomposes landed cost variance by explicit driver (**FX movement, ocean freight, customs duty, port handling/drayage**) with a residual reconciliation check. |
+| **Auditing Multi-Retailer Remittance Statements** | Cryptic remittance codes across Woolworths, Coles, ALDI, Kmart, and Big W prevent cross-account leakage analysis. | Normalizes retailer-specific deduction codes into structured buckets via `01_Rules_Mapping` and flags unmapped codes for immediate classification. |
+| **Recovering Disputable Retail Chargebacks** | Disputable DIFOT fines and shortage claims sit buried inside promotional rebate deductions, leaving recoverable cash unexamined. | Applies configurable dollar thresholds, recoverability flags, owner assignments, and evidence checklists to build an actionable dispute queue. |
+| **Reporting True SKU Profitability to Leadership** | Management relies on a single headline Gross Margin % that masks supply chain overruns and retail compliance leakage. | Generates an end-to-end **SKU Margin Bridge** (`Book Gross Margin` $\rightarrow$ `Realized Landed Margin` $\rightarrow$ `Net Effective Margin`) in `05_Management_Summary`. |
 
 ---
 
-## Who This Costing & Reconciliation Tool Is Built For: Roles & Workflows
+## Who This Tool Is Built For & Supported Scenarios
 
-This dual-format (Free Browser Simulator + Commercial Excel Workbook) toolkit is built for finance, supply chain, and commercial retail teams operating in import-heavy consumer goods:
+### Target Roles & Workflows
 
-- **Importers, Wholesalers & FMCG Brand Operators:** Gain complete visibility over offshore unit economics. Use the **import landed cost calculator** to verify true container arrival costs from Asia/overseas factories through Australian port clearance and domestic delivery.
-- **Cost Accountants, Financial Controllers & Commercial FP&A Teams:** Replace fragile month-end variance reconciliations with a standardized **PO-to-actual landed cost reconciliation template**. Separate FX gains/losses from freight variances and reconcile cost of goods sold (COGS) with full document traceability.
-- **National Account Managers (NAMs) & Retail Commercial Leads:** Stop flying blind into retailer range reviews. Use the **SKU margin bridge and deduction analyzer** to see exactly how trading terms, promotional rebates, and compliance penalties impact net profitability across **Woolworths, Coles, ALDI, Kmart, and Big W**.
-- **Accounts Receivable (AR) & Deduction Recovery Specialists:** Turn messy retailer remittance statements into a prioritized **chargeback dispute tracker**. Isolate high-value compliance fines and shortage claims from contractual rebates so your team only chases recoverable cash backed by delivery evidence.
-- **Supply Chain, Logistics & Procurement Analysts:** Audit freight forwarder invoices, customs broker tariff classifications, and port drayage charges per received unit to identify container utilization inefficiencies and supplier overcharges.
+- **Importers, Wholesalers & FMCG Brand Operators:** Gain visibility over offshore unit economics—verifying true arrival costs from overseas factories through Australian port clearance and domestic delivery.
+- **Cost Accountants, Financial Controllers & Commercial FP&A Teams:** Standardize month-end **PO-to-actual landed cost reconciliations**, isolate FX variance from logistics overruns, and maintain document-level traceability without manual spreadsheet patching.
+- **National Account Managers (NAMs) & Retail Commercial Leads:** Enter retailer range reviews with SKU-level clarity on how trading terms, promotional rebates, and compliance penalties affect net profitability across **Woolworths, Coles, ALDI, Kmart, and Big W**.
+- **Accounts Receivable (AR) & Deduction Recovery Specialists:** Convert raw retailer remittance exports into a prioritized **chargeback dispute queue**, focusing recovery effort on high-value compliance fines and shortage claims supported by delivery evidence.
+- **Supply Chain, Logistics & Procurement Analysts:** Audit freight forwarder bills, customs duty assessments, and port drayage charges per received unit to spot container utilization issues or logistics rate inflation.
 
----
+### Supported Import & Retail Scenarios
 
-## Industry Use Cases & Long-Tail Import/Retail Scenarios
+1. **Australian Supermarket & Department Store Deduction Auditing (Woolworths, Coles, ALDI, Kmart, Big W):** Map `Retailer + Deduction Code` pairs in `01_Rules_Mapping` to separate agreed contractual trading terms, promotional co-op funding, and ullage allowances from disputable DIFOT/OTIF delivery penalties and carton/labeling compliance fines.
+2. **Container-Level Ocean Freight, Customs Duty & FX Variance Decomposition:** When an overseas PO is priced months ahead at a budgeted exchange rate and estimated container rate, but clears customs under currency swings, peak-season congestion surcharges, or port detention fees, `04_Reconciliation` isolates currency impact versus logistics inflation to guide FX hedging or forwarder renegotiations.
+3. **Wholesale Price-Increase Justification & Range Review Preparation:** Replace generic claims of "rising supply chain costs" with auditable, component-level landed cost evidence (FOB, FX, ocean freight, duty, local port handling) during retail buyer negotiations—or identify chronically margin-negative SKUs that require repricing, re-engineering, or delisting.
 
-Whether you import private-label homewares, fast-moving consumer goods (FMCG), apparel, or hardware into major retail chains, this model adapts to high-friction margin scenarios:
+### Operational Scope & Governance Boundaries
 
-### 1. Australian Supermarket & Department Store Deduction Auditing (Woolworths, Coles, ALDI, Kmart, Big W)
-Supplying major Australian national retailers involves navigating complex vendor trading terms, promotional funding, ulage allowances, and strict supply-chain compliance regimes (such as DIFOT / OTIF delivery windows and pallet/carton labeling rules). By mapping **Retailer + Deduction Code** combinations in `01_Rules_Mapping`, commercial teams can automatically separate agreed contractual rebates from disputable compliance penalties.
-
-### 2. Container-Level Ocean Freight, Customs Duty & FX Variance Decomposition
-When an overseas Purchase Order is priced at `0.68 AUD/USD` with an estimated `$3,500` container freight rate, but clears customs three months later at `0.64 AUD/USD` with peak-season congestion surcharges and port detention fees, headline product margins evaporate. The `04_Reconciliation` engine isolates how much of the per-unit cost spike was driven by **currency movement versus logistics inflation**, informing whether finance needs to adjust FX hedging or procurement needs to renegotiate forwarder rates.
-
-### 3. Wholesale Price-Increase Justification & Range Review Preparation
-Retail buyers rarely accept wholesale price increases based on vague claims of "rising supply chain costs." Use the **recalculated landed cost baseline and variance driver breakdown** to present verifiable, component-level cost evidence (duty, ocean freight, FX) during retail buyer negotiations, or identify chronically unprofitable SKUs that require delisting or re-engineering.
+- **Supported scope:** Offshore procurement, ocean freight, Australian import clearance, local port drayage, and wholesale distribution into retail accounts with structured remittance deductions.
+- **Jurisdiction adaptation note:** The default rules and terminology are tailored to Australian import clearance (DAFF/ABF) and Australian national retailers. Teams operating in other jurisdictions can adapt the currency, duty, and retailer mapping tables in `01_Rules_Mapping`, provided local customs valuation, tariff/FTA rules, and indirect tax (GST/VAT) treatments are verified separately.
+- **Out-of-scope disclaimer:** PCRA is an analytical decision-support framework and cost-reconciliation workbook—**not** a transactional ERP, statutory general ledger, licensed customs brokerage filing system, tax advisory service, or automated retailer dispute portal. It does not independently verify third-party freight invoices, establish legal entitlement to recover a retail deduction, or lodge claims with retail buyers. Output accuracy depends strictly on user-supplied source records, code mappings, and parameter assumptions.
 
 ---
-
-### Operational Scope & Governance Disclaimer
-*PCRA is an analytical decision-support framework and cost-reconciliation workbook—not a transactional ERP, statutory general ledger, licensed customs brokerage filing system, tax advisory service, or automated retailer dispute portal. It does not independently verify third-party freight invoices, establish legal entitlement to recover a retail deduction, or lodge claims with retail buyers. Output accuracy depends strictly on the completeness of user-supplied source records, code mappings, and parameter assumptions. The commercial Excel edition requires **Microsoft 365 or Excel 2021 and later** (supporting dynamic array formulas).*
-
----
-
-## About the Creator
-
-I build lightweight, inspectable operational decision-support tools for recurring commercial workflows that have too many moving variables to track mentally, yet do not require deploying a costly enterprise software suite. The guiding engineering question is: **What exact cost, logistics, and commercial data points must be brought together in one place to make the next pricing or dispute decision confidently?**
 
 ## Technical Details
 
@@ -155,16 +188,16 @@ The Excel design uses five sheets and a one-way flow from configuration and sour
 | `05_Management_Summary` | Decision view | Net sales, margin stages, margin erosion, high-impact SKU exceptions, retailer deduction and recovery summaries |
 
 ```text
-01_Rules_Mapping ───────┐
-   │ parameters/rules   │ validation and lookups
-   ▼                    ▼
-02_Source_Data ──────► 03_Cost_Engine
-   │                         │ recalculated baseline
-   └─────────────────────┬───┘
-                         ▼
+01_Rules_Mapping -------+
+   | parameters/rules   | validation and lookups
+   v                    v
+02_Source_Data ------> 03_Cost_Engine
+   |                         | recalculated baseline
+   +---------------------+---+
+                         v
                  04_Reconciliation
-                  │ variance + claims
-                  ▼
+                  | variance + claims
+                  v
                 05_Management_Summary
 ```
 
@@ -179,7 +212,11 @@ The Excel design uses five sheets and a one-way flow from configuration and sour
 
 The source design documents 29 input fields (`In-01` to `In-29`) and 21 key outputs (`Out-01` to `Out-21`). The output layer depends on the parameter mappings and source data; the summary depends on the cost engine and reconciliation results.
 
-### Three Traps That Catch Even Experienced Import Cost Analysts
+### Browser Demo Technical Scope
+
+The GitHub Pages [Browser Demo](https://hyvoid.github.io/landed-cost-calculator-retail-deduction-excel/) is a lightweight client-side walkthrough built to demonstrate the core landed-cost variance decomposition, deduction classification concept, and margin bridge visualization on sample scenarios. It intentionally omits the full 5-sheet Excel data model, multi-thousand-row batch intake, editable lookup dictionaries, dynamic-array audit controls, and local workbook persistence provided by the `.xlsx` edition.
+
+### Analytical Traps & Formula Logic
 
 #### Trap 1 — Treating the existing landed-cost figure as verified
 
@@ -196,12 +233,12 @@ The source design documents 29 input fields (`In-01` to `In-29`) and 21 key outp
 Illustrative business logic:
 
 ```text
-Recalculated FOB (base currency) = FOB unit price × selected FX rate
-Recalculated duty = recalculated FOB × applicable duty rate
+Recalculated FOB (base currency) = FOB unit price * selected FX rate
+Recalculated duty = recalculated FOB * applicable duty rate
 Recalculated landed cost per unit
   = recalculated FOB + estimated freight per unit
     + recalculated duty + estimated other landed cost
-Baseline variance = recalculated landed cost − book landed cost
+Baseline variance = recalculated landed cost - book landed cost
 ```
 
 The source design uses `XLOOKUP`, `LET`, `FILTER`, and dynamic-array outputs to apply the mappings and extend calculations across populated records. The exact tax base and duty treatment must be confirmed for the applicable goods and customs entry.
@@ -222,19 +259,19 @@ The source design uses `XLOOKUP`, `LET`, `FILTER`, and dynamic-array outputs to 
 
 ```text
 Total cost variance
-  = (actual landed cost per unit − expected landed cost per unit)
-    × actual received quantity
+  = (actual landed cost per unit - expected landed cost per unit)
+    * actual received quantity
 
-Freight variance = (actual freight per unit − estimated freight per unit)
-                   × actual received quantity
-Duty variance    = (actual duty per unit − expected duty per unit)
-                   × actual received quantity
-FX variance      = FOB amount × (actual FX rate − budget FX rate)
-                   × actual received quantity
-Port variance    = (actual port cost per unit − estimated other landed cost)
-                   × actual received quantity
+Freight variance = (actual freight per unit - estimated freight per unit)
+                   * actual received quantity
+Duty variance    = (actual duty per unit - expected duty per unit)
+                   * actual received quantity
+FX variance      = FOB amount * (actual FX rate - budget FX rate)
+                   * actual received quantity
+Port variance    = (actual port cost per unit - estimated other landed cost)
+                   * actual received quantity
 
-Residual = total variance − sum of mapped variance components
+Residual = total variance - sum of mapped variance components
 ```
 
 A residual of zero is a useful internal arithmetic check, not proof that every source value or attribution is economically correct. The source specification's current price-variance example reuses the same FOB value for both actual and expected price, which makes that component zero by construction. A genuine purchase-price variance requires a distinct expected FOB price or a documented price-adjustment field. The component logic should be validated before the model is used for formal reporting.
@@ -316,12 +353,12 @@ The design also uses `FILTER` to select populated records, `UNIQUE` to build dis
 **Purpose:** Show how the headline margin changes as landed-cost variance and retailer deductions are incorporated.
 
 ```text
-Net sales = gross billed revenue − contractual rebates
-Book gross margin = net sales − standard landed cost
-Realized margin = book gross margin − landed-cost variance
-Net effective profit = realized margin − non-rebate deductions
-Net effective margin = net effective profit ÷ net sales
-Margin erosion = book gross margin rate − net effective margin rate
+Net sales = gross billed revenue - contractual rebates
+Book gross margin = net sales - standard landed cost
+Realized margin = book gross margin - landed-cost variance
+Net effective profit = realized margin - non-rebate deductions
+Net effective margin = net effective profit / net sales
+Margin erosion = book gross margin rate - net effective margin rate
 ```
 
 The workbook specification groups non-`REB` deduction categories together as non-rebate deductions in its summary logic. That classification should be reviewed against the actual commercial dictionary before treating the result as a final accounting margin.
@@ -366,64 +403,60 @@ The workbook specification groups non-`REB` deduction categories together as non
 
 </details>
 
-## The Business Logic & Methodology
+---
 
-PCRA combines **landed-cost reconstruction, variance analysis, unit-cost allocation, deduction classification, and margin-bridge analysis**. Each method addresses a different failure mode.
+## Questions, Feedback & Ongoing Product Updates
 
-Landed-cost reconstruction establishes a comparable baseline from purchase and import cost components rather than treating a historical spreadsheet figure as authoritative. Unit-cost allocation makes shipment-level charges comparable with product-level economics, provided the allocation quantity and cost basis are appropriate. Variance analysis then turns a single overrun into a structured investigation across the drivers represented in the source data. A reconciliation residual acts as an arithmetic control: if the total cannot be explained by the mapped components, the result is not ready to be trusted.
+This product is maintained and improved through practical use and user feedback. If you use the tool, you can ask questions, suggest improvements, report issues, or follow product updates through the links below.
 
-Deduction classification adds a separate commercial-control layer. A contractual rebate and a disputed delivery fine may both reduce cash received, but they do not imply the same action. Mapping codes, assigning an owner, and identifying required evidence help the team prioritize claims without assuming that every deduction is recoverable.
+- **Questions & workflow fit:** [Ask a question](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions)
+- **Ideas & improvements:** [Suggest an improvement](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/ideas)
+- **Report a bug or issue:** [Open the product issue form](https://github.com/HyVoid/landed-cost-calculator-retail-deduction-excel/issues) *(use the **Report a bug** issue form in this repository and include the tool/workbook version, affected workflow area, expected vs. actual result, and reproducible steps)*
+- **Product updates & changelog:** [Follow product updates](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/product-updates)
 
-Finally, the margin bridge connects these operational findings to the decision management actually needs to make: whether a product remains commercially viable after actual landed costs and retailer deductions. These calculations support investigation and prioritization; they do not replace source-document verification, accounting policy, customs advice, or a legal assessment of a retailer claim.
+_Privacy & data handling reminder: Please use synthetic or adequately de-identified examples only. Do not publish raw workbooks, source ERP exports, retailer remittance files, supplier/customer contracts, customs documents, shipment records, proof-of-delivery (POD) documents, actual deduction codes tied to counterparties, SKU margins, credentials, or personal information in public GitHub issues or discussions. For the browser demo, do not infer data storage, transmission, or retention behavior from the user interface alone—check the current implementation before testing and use synthetic data whenever uncertain._
 
-## Other Tools in This Series
+---
 
-* **[rolling-cashflow-forecast](https://github.com/HyVoid/rolling-cashflow-forecast)** — Why is cash always tight? — Forecast future liquidity under changing operational and financial assumptions.
-* **[Multi-Currency-Trade-Financial-Analyzer](https://github.com/HyVoid/Multi-Currency-Trade-Financial-Analyzer)** — Which trade flows are actually profitable after currency effects? — Measure multi-currency trade profitability across cross-border operations.
-* **[RTL_Loan_Sizer_Pricer](https://github.com/HyVoid/RTL_Loan_Sizer_Pricer)** — What financing structure is supportable under different borrower and collateral scenarios? — Compare lending scenarios using risk-adjusted financing assumptions.
-* **[Personal-Business-Dual-Track-Budget-Manager](https://github.com/HyVoid/Personal-Business-Dual-Track-Budget-Manager)** — Where is personal and business cash being mixed or misallocated? — Separate personal and business cash flows into independently tracked budget tracks.
-* **[Multifamily-Value-Add-Acquisition-Model](https://github.com/HyVoid/Multifamily-Value-Add-Acquisition-Model)** — Does this real estate acquisition still create equity value after renovation and operating assumptions? — Evaluate multifamily acquisition returns under renovation financing and operating scenarios.
-* **[Real-Estate-Valuation-all-in-one-calculator](https://github.com/HyVoid/Real-Estate-Valuation-all-in-one-calculator)** — What is a property worth under different valuation methods? — Calculate property value across multiple valuation methods with tax and capital expenditure modeling.
-* **[multi-entity-expense-allocation](https://github.com/HyVoid/multi-entity-expense-allocation)** — Are shared costs being allocated fairly across entities or are some assets overburdened while others escape their true cost exposure? — Distribute supplier invoices across multiple legal entities and operating assets using configurable allocation methodologies.
-* **[investment-pool-nav-excel-template](https://github.com/HyVoid/investment-pool-nav-excel-template)** — What is each participant actually owed based on their entry timing and current pool value? — Track investment pool ownership continuously using NAV-based unit accounting.
-* **[shopify-cash-flow-forecast-excel-toolkit](https://github.com/HyVoid/shopify-cash-flow-forecast-excel-toolkit)** — Which operational commitments will create a cash problem in the next twelve weeks? — Connect Shopify sales bank transactions advertising spend and inventory purchasing into a unified cash flow decision framework.
-* **[Revenue-Management-Decision-Engine](https://github.com/HyVoid/Revenue-Management-Decision-Engine)** — Has enough meaningful information changed to justify a pricing adjustment? — Govern pricing recommendations through configurable guard rails that prevent unnecessary revenue volatility.
-* **[amazon-wbr-sqp-analytics-template](https://github.com/HyVoid/amazon-wbr-sqp-analytics-template)** — What actually changed in the business this period and which products or keywords drove the change? — Transform Amazon Seller Central SQP and Sellerboard exports into standardized executive business reviews.
-* **[food-manufacturing-cost-calculator-excel](https://github.com/HyVoid/food-manufacturing-cost-calculator-excel)** — Which products are actually profitable after all manufacturing costs are allocated and which are destroying margin? — Allocate factory labor utilities overhead and material costs to every SKU for true unit manufacturing economics.
-* **[ecommerce-profit-calculator-excel](https://github.com/HyVoid/ecommerce-profit-calculator-excel)** — Which orders are actually profitable after all hidden costs and where is money leaking across channels and currencies? — Reconstruct true order-level profitability by reconciling sales payouts shipping costs payment fees and marketplace commissions across multi-channel e-commerce operations.
-* **[construction-job-costing-excel-template](https://github.com/HyVoid/construction-job-costing-excel-template)** — Which contractor projects and customers are actually profitable after all job costs? — Connect lead estimation, job execution, and actual cost tracking into a unified contractor profitability framework.
-* **[Flora-Pastry-Coffee-Shop-Operating-Control-System](https://github.com/HyVoid/Flora-Pastry-Coffee-Shop-Operating-Control-System)** — Is the shop genuinely profitable after all ingredient, labor, and operating costs? — Connect recipe costing, sales, inventory consumption, and operating expenses into a unified profitability and cash flow framework.
-* **[freight-forwarder-job-costing-excel](https://github.com/HyVoid/freight-forwarder-job-costing-excel)** — Which freight bookings are actually profitable after all costs, fees, and currency conversion? — Measure booking-level freight profitability by reconciling revenue, COGS, bank fees, and container costs across mixed-currency transactions.
-* **[cross-entity-logistics-console](https://github.com/HyVoid/cross-entity-logistics-console)** — Which containers and customers are actually profitable across customs and fleet operations? — Consolidate customs clearance and fleet execution data into a single container-level profitability view.
-* **[family-loan-tracker-excel](https://github.com/HyVoid/family-loan-tracker-excel)** — What is actually owed today after years of transfers and accrued interest? — Reconcile long-term fund transfers and interest accruals into a current outstanding balance.
-* **[3-statement-financial-model-excel](https://github.com/HyVoid/3-statement-financial-model-excel)** — What will our financial statements look like under different operating and financing scenarios? — Forecast integrated financial statements by linking revenue, expenses, working capital, and debt into a unified model.
-* **[assisted-living-cost-allocation-excel](https://github.com/HyVoid/assisted-living-cost-allocation-excel)** — How much of each building's reported margin is actually generated by that building versus by the way corporate costs were allocated? — Allocate shared expenses across operating units while preserving source transactions and reconciling unit-level results to company totals.
-* **[real-estate-development-feasibility-excel](https://github.com/HyVoid/real-estate-development-feasibility-excel)** — At what maximum land acquisition price does this development project become a bankable investment? — Evaluate residential development opportunities by screening land comparables, estimating construction costs, and calculating profit-on-cost thresholds.
-* **[uk-residential-costing-software](https://github.com/HyVoid/uk-residential-costing-software)** — Will this construction project actually hit its target margin once site logistics, waste factors, and trade rate changes are accounted for? — Separate physical building quantities from volatile trade rates and site preliminaries to cascade commercial markups across tender budgets and client quotations.
-* **[b2b-pricing-landed-cost-excel-model](https://github.com/HyVoid/b2b-pricing-landed-cost-excel-model)** — Which wholesale prices and customer segments actually preserve margin once freight, duties, payment terms, and FX are fully costed? — Calculate SKU-level landed costs, cost-to-serve, and pocket-margin price waterfalls to simulate cross-border wholesale profitability.
-* **[custom-label-pricing-calculator](https://github.com/HyVoid/custom-label-pricing-calculator)** — What should we charge for a custom label order at each quantity tier to stay competitive and profitable? — Calculate parametric label pricing by modeling substrate square-inch costs, setup charges, and quantity-tier discount breaks against competitor benchmarks.
-* **[saas-finance-mrr-burn-rate-excel](https://github.com/HyVoid/saas-finance-mrr-burn-rate-excel)** — Can we make this week's hiring, marketing, and vendor commitments without running out of cash before the books close? — Track weekly cash burn pacing, MRR/ARR waterfall variance, retention metrics, and payroll costs against budget before month-end close.
-* **[startup-financial-model-excel](https://github.com/HyVoid/startup-financial-model-excel)** — Will our growth plan run out of cash before cohort monetization catches up? — Forecast multi-year cash burn, runway, unit economics, and fundraising dilution from bottom-up cohort and headcount assumptions.
-* **[shopify-pnl-reconciliation-excel](https://github.com/HyVoid/shopify-pnl-reconciliation-excel)** — Is each Shopify storefront actually profitable once true SKU-level costs, shared expenses, and bank charges are reconciled? — Reconcile multi-store Shopify sales exports against SKU-level COGS, allocated multi-currency OPEX, and bank statements to produce a trustworthy monthly P&L.
-* **[travel-agency-accounting-excel-template](https://github.com/HyVoid/travel-agency-accounting-excel-template)** — Which tour bookings actually generate net profit and positive cash flow after supplier costs and B2B collections? — Calculate per-booking tour job costs, gross margins, AR/AP settlement, and operating cash flow across multiple currencies.
+## About Theseus Workshop
 
-## Questions, Feedback & Product Updates
+**Practical industry frameworks, simplified into everyday Excel tools.**
 
-This repository is part of the Theseus Workshop collection of lightweight, reusable business decision-support tools. Feedback is welcome on practical usage questions, workflow gaps, reproducible calculation problems, and improvement ideas.
+Theseus Workshop turns established business and operational logic into practical, lightweight decision tools. Our focus is to make useful analysis accessible through familiar spreadsheets, with clear workflows and without unnecessary software complexity.
 
-- **Questions and usage help:** [Open a discussion](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions)
-- **Ideas and workflow suggestions:** [Share an idea](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/ideas)
-- **Product updates:** [Follow product updates](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/product-updates)
-- **Technical bugs:** Use the **Report a bug** issue form in this repository. Include the tool / workbook version, affected workflow area, expected vs. actual result, and reproducible steps.
+- **Get this tool:** [Theseus Workshop Product Page](https://theseusworkshop.com/l/nakbxr?utm_source=github&utm_medium=GitHub%20README)
+- **Browse all toolkits:** [Theseus Workshop](https://theseusworkshop.com)
 
-## Privacy & Data Handling Notice
+### Companion Tools
 
-Please use synthetic or adequately de-identified examples when reporting issues. Do not publish raw workbooks, source exports, credentials, personal information, or confidential commercial records in public GitHub issues or discussions.
+Explore adjacent workbooks in the Theseus Workshop catalog that support related stages of cross-border sourcing, logistics costing, wholesale pricing, and cash management:
 
-Do not publish retailer remittance files, supplier / customer contracts, customs documents, shipment records, proof-of-delivery documents, actual deduction codes tied to counterparties, or SKU margins. Use synthetic values and invented codes.
+- **[b2b-pricing-landed-cost-excel-model](https://github.com/HyVoid/b2b-pricing-landed-cost-excel-model)** — Calculate SKU-level landed costs, cost-to-serve, and pocket-margin price waterfalls to simulate cross-border wholesale profitability.
+- **[Multi-Currency-Trade-Financial-Analyzer](https://github.com/HyVoid/Multi-Currency-Trade-Financial-Analyzer)** — Measure multi-currency trade profitability across cross-border operations after currency effects.
+- **[freight-forwarder-job-costing-excel](https://github.com/HyVoid/freight-forwarder-job-costing-excel)** — Measure booking-level freight profitability by reconciling revenue, COGS, bank fees, and container costs across mixed-currency transactions.
+- **[cross-entity-logistics-console](https://github.com/HyVoid/cross-entity-logistics-console)** — Consolidate customs clearance and fleet execution data into a single container-level profitability view.
+- **[food-manufacturing-cost-calculator-excel](https://github.com/HyVoid/food-manufacturing-cost-calculator-excel)** — Allocate factory labor, utilities, overhead, and material costs to every SKU for true unit manufacturing economics.
+- **[ecommerce-profit-calculator-excel](https://github.com/HyVoid/ecommerce-profit-calculator-excel)** — Reconstruct true order-level profitability by reconciling sales payouts, shipping costs, payment fees, and marketplace commissions across multi-channel e-commerce operations.
+- **[rolling-cashflow-forecast](https://github.com/HyVoid/rolling-cashflow-forecast)** — Forecast future liquidity under changing operational, purchasing, and financial assumptions.
 
-For browser-based tools, do not infer data storage, transmission, or retention behavior from the user interface alone. Check the current implementation and applicable data-handling notes before testing with real business data. When uncertain, use synthetic data only.
+---
 
 ## License
 
-This project is licensed under the **Apache License 2.0**. See the [Apache License 2.0 text](https://www.apache.org/licenses/LICENSE-2.0) for the license terms.
+The documentation and browser demo files hosted in this GitHub repository are licensed under the **Apache License 2.0**. See the [Apache License 2.0 text](https://www.apache.org/licenses/LICENSE-2.0) for the full license terms.
+
+*Note on commercial workbook scope:* The paid **Full Excel Workbook (`.xlsx`)** distributed through Theseus Workshop is a separate commercial deliverable governed by its applicable purchase and usage terms on the product page rather than the repository's Apache 2.0 license.
+
+---
+
+## Stay Connected with Theseus Workshop
+
+This workbook is part of a wider collection of practical tools for recurring business decisions. **Theseus Workshop** turns established business and industry logic into straightforward Excel tools that everyday operators can use—without unnecessary software complexity.
+
+If you would like to hear about new tools, practical workflow ideas, and updates from our work, you are welcome to follow along *(completely optional)*:
+
+1. **Browse all toolkits:** [Theseus Workshop](https://theseusworkshop.com)
+2. **Read the Journal:** [learn the magic here](https://blog.theseusworkshop.com/)
+3. **subscribe to our latest updates:** [let's see what's cool next](https://theseusworkshop.com/subscribe)
+
+Thank you again for being part of **Theseus Workshop**. We hope this workbook makes your import costing and margin reconciliation clearer, smoother, and more rewarding.
